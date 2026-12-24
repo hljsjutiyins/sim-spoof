@@ -1,0 +1,6 @@
+#!name=TikTok US SIM
+#!desc=Rewrite SIM region to US Verizon
+[Script]
+tiktok-us = type=http-response,pattern=^https://.*tiktokv\.com/.*,requires-body=1,max-size=0,script-path=https://raw.githubusercontent.com/hljsjutiyins/sim-spoof/master/tiktok-us.js
+[MITM]
+hostname = %APPEND% *.tiktokv.com, *.tiktok.com
