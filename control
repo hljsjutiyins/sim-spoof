@@ -1,0 +1,9 @@
+Package: com.bingwang.simspoof
+Name: SIMSpoof
+Version: 1.0
+Architecture: iphoneos-arm64
+Description: Spoof carrier to Verizon US, locale en_US, timezone America/New_York
+Maintainer: BingWang
+Author: BingWang
+Section: Tweaks
+Depends: ellekit
